@@ -1,0 +1,18 @@
+{
+  "backlog": {
+    "enabled": false,
+    "hours": 24
+  },
+  "in-progress": {
+    "enabled": true,
+    "hours": 24
+  },
+  "paused": {
+    "enabled": false,
+    "hours": 24
+  },
+  "closed": {
+    "enabled": false,
+    "hours": 24
+  }
+}

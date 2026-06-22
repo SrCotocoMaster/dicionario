@@ -1,0 +1,15 @@
+[Unit]
+Description=Dicionário De um Programador — PWA Web App
+After=network.target
+
+[Service]
+Type=simple
+User=progr
+WorkingDirectory=/home/%i/projects/dicionario-programador
+ExecStart=/usr/bin/npx tsx server/index.ts
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
